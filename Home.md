@@ -1,6 +1,6 @@
 # Distributed LLM Training with PyTorch DDP — Wiki
 
-Welcome to the documentation for a **runnable data-parallel training demonstration** using PyTorch. The project has two clearly separated modes: a small causal Transformer built from scratch, and adapter-based fine-tuning of a pretrained Qwen2.5-0.5B-Instruct model.
+Welcome to the documentation for a **runnable data-parallel training demonstration** using PyTorch. The project has two clearly separated modes: **a small causal Transformer built from scratch**and adapter-based fine-tuning of a pretrained Qwen2.5-0.5B-Instruct model.
 
 > **Scope:** This code implements **DistributedDataParallel (DDP)**,tensor parallelism, or an inference-serving system. DDP replicates the model in every worker and averages gradients. The tiny model is not a frontier-scale LLM. GPU/Qwen runs are optional and have been validated as part of this documentation package.
 
@@ -34,6 +34,6 @@ text corpus → IndexedTextDataset → DistributedSampler (per rank)
 
 ## Validation performed for this package
 
-The tiny mode executed successfully for one CPU worker and two CPU DDP workers, each for two steps. Each run wrote a checkpoint. Qwen LoRA, CUDA and multi-GPU performance have **not** been tested.
+Tiny mode executed successfully with one CPU worker and two CPU DDP workers, each for two steps. Each run wrote a checkpoint. Qwen LoRA, CUDA and multi-GPU performance have **not** been tested.
 
 See [[Publishing-the-Wiki]] for the separate GitHub code repository and Wiki publication process.
