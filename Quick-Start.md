@@ -35,7 +35,8 @@ This command downloads pretrained weights and requires compatible CUDA hardware 
 ## 4. Custom corpus
 
 ```powershell
-python llm_ddp_parallel_training.py --model tiny --cpu --corpus-file examples/sample_corpus.txt --repeat 1 --max-steps 2
+@("The tiny model reads text.", "The corpus uses one example per line.") | Set-Content -Encoding utf8 sample_corpus.txt
+python llm_ddp_parallel_training.py --model tiny --cpu --corpus-file sample_corpus.txt --repeat 1 --max-steps 2
 ```
 
 See [[Configuration]] and [[Troubleshooting]].

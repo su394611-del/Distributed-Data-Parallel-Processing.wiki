@@ -17,7 +17,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-The uploaded manifest is named `llm_ddp_requirements_.txt`. The publication package includes an identical `requirements.txt` alias because the original README and notebook refer to that conventional filename. No original dependency specification was modified.
+The code repository tracks `requirements.txt` at its root.
 
 For a GPU, install an official CUDA-enabled PyTorch package appropriate to the driver before installing optional ML libraries. `torch>=2.6` alone does not guarantee a CUDA build.
 

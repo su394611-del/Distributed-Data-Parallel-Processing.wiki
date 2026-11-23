@@ -2,7 +2,7 @@
 
 Welcome to the documentation for a **runnable data-parallel training demonstration** using PyTorch. The project has two clearly separated modes: **a small causal Transformer built from scratch**and adapter-based fine-tuning of a pretrained Qwen2.5-0.5B-Instruct model.
 
-> **Scope:** This code implements **DistributedDataParallel (DDP)**,tensor parallelism, or an inference-serving system. DDP replicates the model in every worker and averages gradients. The tiny model is not a frontier-scale LLM. GPU/Qwen runs are optional and have been validated as part of this documentation package.
+> **Scope:** This code implements **DistributedDataParallel (DDP)** for model training. DDP replicates the model in every worker and averages gradients. The tiny model is not a frontier-scale LLM. GPU/Qwen runs require separate validation on compatible CUDA hardware.
 
 ## Start here
 
@@ -18,11 +18,10 @@ Welcome to the documentation for a **runnable data-parallel training demonstrati
 | --- | --- |
 | `llm_ddp_parallel_training.py` | Training CLI: tiny causal Transformer or Qwen LoRA |
 | `LLM_DDP_Parallel_Training.ipynb` | Notebook that writes and launches the training script |
-| `llm_ddp_requirements_.txt` | Original dependency manifest |
-| `requirements.txt` | Compatible copy of dependency manifest, added by packaging |
+| `requirements.txt` | Python dependencies |
 | `README.md` | Original project README |
 | `diagrams/*.mmd` | Standalone editable Mermaid sources, in the code repository |
-| `wiki/*.md` | GitHub Wiki source pages, published separately |
+| [Wiki repository](https://github.com/su394611-del/Distributed-Data-Parallel-Processing.wiki.git) | Published Wiki Markdown |
 
 ## Basic flow
 
